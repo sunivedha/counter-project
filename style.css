@@ -1,0 +1,25 @@
+#h1{
+    text-align: center;
+    color: crimson;
+}
+#h2{
+    text-align:center;
+    background-color: bisque;
+}
+#count{
+    text-align:center;
+    font-size: 6em;
+    border: 3px solid black;
+}
+#buttonconatiner{
+    text-align: center;
+}
+.button{
+    padding: 10px 25px;
+    background-color: brown;
+    color:antiquewhite;
+    border-radius: 10px;
+}
+.button:hover{
+    background-color: rgb(227, 73, 73);
+}
